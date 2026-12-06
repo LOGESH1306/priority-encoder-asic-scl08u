@@ -1,0 +1,9 @@
+2026-12-04 11:01:41 +0530: Starting running SCL C1D Klayout LVS runset on /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/verification/diag_respin/priority_encoder_FINAL_diag_respin.gds with top cell priority_encoder
+2026-12-04 11:01:41 +0530: deep mode is enabled.
+2026-12-04 11:01:41 +0530: Netlist file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/verification/diag_respin/priority_encoder.cdl
+2026-12-04 11:01:41 +0530: Extracted netlist file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/verification/diag_respin/priority_encoder_diag_extracted.cir
+2026-12-04 11:01:41 +0530: Final report: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/reports/lvs/priority_encoder_diag.lvsdb
+2026-12-04 11:01:42 +0530: LVS Total Run time 1.255931 seconds
+2026-12-04 11:01:42 +0530: ==========================================
+2026-12-04 11:01:42 +0530: INFO : Congratulations! Netlists match.
+2026-12-04 11:01:42 +0530: ==========================================

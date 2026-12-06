@@ -1,0 +1,188 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2019  Clifford Wolf <clifford@clifford.at>           |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+
+
+-- Running command `
+  read_liberty -lib /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib;
+  read_liberty -lib /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib;
+  read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v;
+  hierarchy -check -top priority_encoder;
+  proc;
+  flatten;
+  opt;
+  check -assert
+' --
+
+1. Executing Liberty frontend.
+Imported 59 cell types from liberty file.
+
+2. Executing Liberty frontend.
+Imported 22 cell types from liberty file.
+
+3. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v' to AST representation.
+Generating RTLIL representation for module `\priority_encoder_core'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v' to AST representation.
+Generating RTLIL representation for module `\priority_encoder'.
+Successfully finished Verilog frontend.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \priority_encoder_core
+
+5.2. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \priority_encoder_core
+Removed 0 unused modules.
+
+6. Executing PROC pass (convert processes to netlists).
+
+6.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1 in module priority_encoder_core.
+Removed a total of 0 dead cases.
+
+6.3. Executing PROC_INIT pass (extract init attributes).
+
+6.4. Executing PROC_ARST pass (detect async resets in processes).
+
+6.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1'.
+     1/10: $4\valid[0:0]
+     2/10: $4\out[1:0]
+     3/10: $3\valid[0:0]
+     4/10: $3\out[1:0]
+     5/10: $2\valid[0:0]
+     6/10: $2\out[1:0]
+     7/10: $1\valid[0:0]
+     8/10: $1\out[1:0]
+     9/10: $0\valid[0:0]
+    10/10: $0\out[1:0]
+
+6.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\priority_encoder_core.\out' from process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1'.
+No latch inferred for signal `\priority_encoder_core.\valid' from process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1'.
+
+6.7. Executing PROC_DFF pass (convert process syncs to FFs).
+
+6.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1'.
+Removing empty process `priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$1'.
+Cleaned up 4 empty switches.
+
+7. Executing FLATTEN pass (flatten design).
+Using template priority_encoder_core for cells of type priority_encoder_core.
+<suppressed ~1 debug messages>
+No more expansions possible.
+Deleting now unused module priority_encoder_core.
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$6.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$9.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$12.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$17.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$20.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$23.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$29.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$32.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$38.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$41.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$47.
+    dead port 1/2 on $mux $techmap\u_core.$procmux$53.
+Removed 12 multiplexer ports.
+<suppressed ~2 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+Removed 0 unused cells and 43 unused wires.
+<suppressed ~1 debug messages>
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+8.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+
+8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+8.16. Finished OPT passes. (There is nothing left to do.)
+
+9. Executing CHECK pass (checking for obvious problems).
+checking module priority_encoder..
+found and reported 0 problems.
+
+End of script. Logfile hash: f6576bbb9b
+CPU: user 0.19s system 0.01s, MEM: 20.30 MB total, 13.64 MB resident
+Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+Time spent: 71% 4x read_liberty (0 sec), 14% 1x proc_dff (0 sec), ...

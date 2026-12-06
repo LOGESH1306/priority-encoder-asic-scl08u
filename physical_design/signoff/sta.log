@@ -1,0 +1,54 @@
+[INFO ODB-0222] Reading LEF file: /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef
+[INFO ODB-0223]     Created 6 technology layers
+[INFO ODB-0224]     Created 1 technology vias
+[INFO ODB-0226] Finished LEF file:  /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef
+[INFO ODB-0225]     Created 65 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef
+[INFO ODB-0225]     Created 22 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6268, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6283, tran group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6288, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib line 6303, tran group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6269, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6284, tran group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6289, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib line 6304, tran group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6269, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6284, tran group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6289, prop group not in timing group.
+[WARNING STA-0903] /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib line 6304, tran group not in timing group.
+=== MULTI-CORNER SIGN-OFF STA SUMMARY (COMBINATIONAL) ===
+worst slack 4.74
+worst slack 2.58
+wns 0.00
+tns 0.00
+--- Corner TYP ---
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+in[2] (input)                        valid (output)                          8.81
+
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+in[2] (input)                        out[0] (output)                         3.88
+
+--- Corner MAX (Slow) ---
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+in[2] (input)                        valid (output)                          4.74
+
+--- Corner MIN (Fast) ---
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+in[3] (input)                        valid (output)                         10.52
+
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+in[2] (input)                        out[0] (output)                         2.58
+
+Signoff STA completed successfully.

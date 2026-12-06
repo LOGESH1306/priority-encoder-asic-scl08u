@@ -1,0 +1,29 @@
+Startpoint: in[2] (input port)
+Endpoint: valid (output port)
+Path Group: path delay
+Path Type: max
+Corner: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v in[2] (in)
+   2.24    2.24 v u_pad_in_2/OUT1 (IPAD00)
+   2.73    4.98 v _5_/OUT1 (OR2100)
+   1.97    6.94 v _6_/OUT1 (OR3100)
+   0.79    7.73 ^ u_drv_val_a/OUT1 (INVR02)
+   0.87    8.60 v u_drv_val_b/OUT1 (INVR05)
+   2.38   10.99 v u_pad_valid/PAD (OTPD02)
+   0.00   10.99 v valid (out)
+          10.99   data arrival time
+
+  15.00   15.00   max_delay
+   0.00   15.00   output external delay
+          15.00   data required time
+---------------------------------------------------------
+          15.00   data required time
+         -10.99   data arrival time
+---------------------------------------------------------
+           4.01   slack (MET)
+
+

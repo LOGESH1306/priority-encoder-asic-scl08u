@@ -1,0 +1,16 @@
+  MISMATCH DETAIL [ASPAD00 vs ASPAD00]:
+    unmatched pin   : lay=None vs sch=PADIN
+LVSDB: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/reports/lvs/priority_encoder_diag.lvsdb
+Matched=11, Mismatched=1, Skipped=0
+  MISMATCH: ASPAD00 vs ASPAD00 status=Match unm_devs=0 unm_nets=0 unm_pins=1 unm_subs=0
+  MATCH   : INVR00 vs INVR00 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : INVR02 vs INVR02 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : INVR05 vs INVR05 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : IPAD00 vs IPAD00 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : OR2100 vs OR2100 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : OR3100 vs OR3100 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : ORND00 vs ORND00 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : OTPD02 vs OTPD02 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : PVDD01 vs PVDD01 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : PVSS01 vs PVSS01 status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0
+  MATCH   : priority_encoder vs PRIORITY_ENCODER status=Match unm_devs=0 unm_nets=0 unm_pins=0 unm_subs=0

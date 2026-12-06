@@ -1,0 +1,37 @@
+[INFO ODB-0222] Reading LEF file: /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef
+[INFO ODB-0223]     Created 6 technology layers
+[INFO ODB-0224]     Created 1 technology vias
+[INFO ODB-0226] Finished LEF file:  /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef
+[INFO ODB-0225]     Created 65 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef
+[INFO ODB-0225]     Created 22 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef
+[INFO ODB-0222] Reading LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef
+[INFO ODB-0127] Reading DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/routing/priority_encoder_rt.def
+[INFO ODB-0128] Design: priority_encoder
+[INFO ODB-0130]     Created 9 pins.
+[INFO ODB-0131]     Created 279 components and 604 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 558 connections.
+[INFO ODB-0133]     Created 22 nets and 41 connections.
+[INFO ODB-0134] Finished DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/routing/priority_encoder_rt.def
+[INFO RCX-0431] Defined process_corner /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openrcx/scl800.rcx.lib with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openrcx/scl800.rcx.lib
+[INFO RCX-0008] extracting parasitics of priority_encoder ...
+[INFO RCX-0435] Reading extraction model file /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openrcx/scl800.rcx.lib ...
+[INFO RCX-0436] RC segment generation priority_encoder (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 26 rc segments
+[INFO RCX-0439] Coupling Cap extraction priority_encoder ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 138 wires to be extracted
+[INFO RCX-0442] 65% completion -- 90 wires have been extracted
+[INFO RCX-0442] 100% completion -- 138 wires have been extracted
+[INFO RCX-0045] Extract 22 nets, 40 rsegs, 40 caps, 44 ccs
+[INFO RCX-0015] Finished extracting priority_encoder.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0443] 22 nets finished
+[INFO RCX-0017] Finished writing SPEF ...
+Parasitic extraction completed successfully.

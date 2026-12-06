@@ -1,0 +1,13 @@
+[INFO ODB-0227] LEF file: /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef, created 6 layers, 1 vias
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef, created 65 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef, created 22 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/floorplan/priority_encoder.def
+[INFO ODB-0128] Design: priority_encoder
+[INFO ODB-0130]     Created 7 pins.
+[INFO ODB-0131]     Created 27 components and 100 component-terminals.
+[INFO ODB-0133]     Created 22 nets and 41 connections.
+[INFO ODB-0134] Finished DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/floorplan/priority_encoder.def
+[INFO PDN-0001] Inserting grid: Core_1
+[INFO PDN-0500] Runtime: 0.01s
+PDN generation + pad-ring abutment completed.

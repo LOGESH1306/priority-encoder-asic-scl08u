@@ -1,0 +1,284 @@
+Startpoint: in[2] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v in[2] (in)
+   0.89    0.89 v u_pad_in_2/OUT1 (IPAD00)
+   0.33    1.22 ^ _4_/OUT1 (ORND00)
+   0.28    1.50 v u_drv_out0_a/OUT1 (INVR02)
+   0.20    1.69 ^ u_drv_out0_b/OUT1 (INVR05)
+   0.88    2.58 ^ u_pad_out_0/PAD (OTPD02)
+   0.00    2.58 ^ out[0] (out)
+           2.58   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -2.58   data arrival time
+---------------------------------------------------------
+           2.58   slack (MET)
+
+
+Startpoint: in[3] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[3] (in)
+   1.00    1.00 ^ u_pad_in_3/OUT1 (IPAD00)
+   0.36    1.36 v _2_/OUT1 (INVR00)
+   0.21    1.56 ^ _4_/OUT1 (ORND00)
+   0.28    1.84 v u_drv_out0_a/OUT1 (INVR02)
+   0.20    2.04 ^ u_drv_out0_b/OUT1 (INVR05)
+   0.88    2.92 ^ u_pad_out_0/PAD (OTPD02)
+   0.00    2.92 ^ out[0] (out)
+           2.92   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -2.92   data arrival time
+---------------------------------------------------------
+           2.92   slack (MET)
+
+
+Startpoint: in[0] (input port)
+Endpoint: valid (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[0] (in)
+   1.00    1.00 ^ u_pad_in_0/OUT1 (IPAD00)
+   0.69    1.69 ^ _6_/OUT1 (OR3100)
+   0.27    1.95 v u_drv_val_a/OUT1 (INVR02)
+   0.20    2.15 ^ u_drv_val_b/OUT1 (INVR05)
+   0.88    3.04 ^ u_pad_valid/PAD (OTPD02)
+   0.00    3.04 ^ valid (out)
+           3.04   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.04   data arrival time
+---------------------------------------------------------
+           3.04   slack (MET)
+
+
+Startpoint: in[1] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[1] (in)
+   1.01    1.01 ^ u_pad_in_1/OUT1 (IPAD00)
+   0.35    1.36 v _3_/OUT1 (INVR00)
+   0.34    1.70 ^ _4_/OUT1 (ORND00)
+   0.28    1.97 v u_drv_out0_a/OUT1 (INVR02)
+   0.20    2.17 ^ u_drv_out0_b/OUT1 (INVR05)
+   0.88    3.05 ^ u_pad_out_0/PAD (OTPD02)
+   0.00    3.05 ^ out[0] (out)
+           3.05   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.05   data arrival time
+---------------------------------------------------------
+           3.05   slack (MET)
+
+
+Startpoint: in[3] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v in[3] (in)
+   0.89    0.89 v u_pad_in_3/OUT1 (IPAD00)
+   0.19    1.08 ^ _2_/OUT1 (INVR00)
+   0.36    1.44 v _4_/OUT1 (ORND00)
+   0.14    1.57 ^ u_drv_out0_a/OUT1 (INVR02)
+   0.34    1.91 v u_drv_out0_b/OUT1 (INVR05)
+   1.15    3.06 v u_pad_out_0/PAD (OTPD02)
+   0.00    3.06 v out[0] (out)
+           3.06   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.06   data arrival time
+---------------------------------------------------------
+           3.06   slack (MET)
+
+
+Startpoint: in[1] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v in[1] (in)
+   0.90    0.90 v u_pad_in_1/OUT1 (IPAD00)
+   0.19    1.09 ^ _3_/OUT1 (INVR00)
+   0.38    1.47 v _4_/OUT1 (ORND00)
+   0.14    1.61 ^ u_drv_out0_a/OUT1 (INVR02)
+   0.34    1.95 v u_drv_out0_b/OUT1 (INVR05)
+   1.15    3.10 v u_pad_out_0/PAD (OTPD02)
+   0.00    3.10 v out[0] (out)
+           3.10   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.10   data arrival time
+---------------------------------------------------------
+           3.10   slack (MET)
+
+
+Startpoint: in[2] (input port)
+Endpoint: out[0] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[2] (in)
+   1.00    1.00 ^ u_pad_in_2/OUT1 (IPAD00)
+   0.47    1.47 v _4_/OUT1 (ORND00)
+   0.14    1.61 ^ u_drv_out0_a/OUT1 (INVR02)
+   0.34    1.95 v u_drv_out0_b/OUT1 (INVR05)
+   1.15    3.10 v u_pad_out_0/PAD (OTPD02)
+   0.00    3.10 v out[0] (out)
+           3.10   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.10   data arrival time
+---------------------------------------------------------
+           3.10   slack (MET)
+
+
+Startpoint: in[1] (input port)
+Endpoint: valid (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[1] (in)
+   1.01    1.01 ^ u_pad_in_1/OUT1 (IPAD00)
+   0.76    1.77 ^ _6_/OUT1 (OR3100)
+   0.27    2.03 v u_drv_val_a/OUT1 (INVR02)
+   0.20    2.23 ^ u_drv_val_b/OUT1 (INVR05)
+   0.88    3.12 ^ u_pad_valid/PAD (OTPD02)
+   0.00    3.12 ^ valid (out)
+           3.12   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.12   data arrival time
+---------------------------------------------------------
+           3.12   slack (MET)
+
+
+Startpoint: in[3] (input port)
+Endpoint: out[1] (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ in[3] (in)
+   1.00    1.00 ^ u_pad_in_3/OUT1 (IPAD00)
+   0.70    1.70 ^ _5_/OUT1 (OR2100)
+   0.33    2.04 v u_drv_out1_a/OUT1 (INVR02)
+   0.20    2.24 ^ u_drv_out1_b/OUT1 (INVR05)
+   0.89    3.13 ^ u_pad_out_1/PAD (OTPD02)
+   0.00    3.13 ^ out[1] (out)
+           3.13   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.13   data arrival time
+---------------------------------------------------------
+           3.13   slack (MET)
+
+
+Startpoint: in[1] (input port)
+Endpoint: valid (output port)
+Path Group: path delay
+Path Type: min
+Corner: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v in[1] (in)
+   0.90    0.90 v u_pad_in_1/OUT1 (IPAD00)
+   0.63    1.53 v _6_/OUT1 (OR3100)
+   0.14    1.67 ^ u_drv_val_a/OUT1 (INVR02)
+   0.34    2.01 v u_drv_val_b/OUT1 (INVR05)
+   1.15    3.16 v u_pad_valid/PAD (OTPD02)
+   0.00    3.16 v valid (out)
+           3.16   data arrival time
+
+   0.00    0.00   min_delay
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -3.16   data arrival time
+---------------------------------------------------------
+           3.16   slack (MET)
+
+

@@ -1,0 +1,10 @@
+18. Executing LTP pass (find longest path).
+
+Longest topological path in priority_encoder (length=6):
+    0: \in [3]
+    1: \in_core [3] (via u_pad_in_3)
+    2: \out_core [1] (via $abc$115$auto$blifparse.cc:371:parse_blif$119)
+    3: \valid_core (via $abc$115$auto$blifparse.cc:371:parse_blif$120)
+    4: \valid_inv_n (via u_drv_val_a)
+    5: \valid_drv (via u_drv_val_b)
+    6: \valid (via u_pad_valid)

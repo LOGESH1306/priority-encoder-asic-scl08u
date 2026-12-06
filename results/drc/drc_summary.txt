@@ -1,0 +1,8 @@
+================================================================================
+DRC REPORT SUMMARY: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/reports/drc/final_drc.lyrdb
+================================================================================
+Total Categories Checked : 71
+Total Violations         : 0
+DRC Status               : PASS (0 violations)
+
+All checked DRC rules reported 0 violations.

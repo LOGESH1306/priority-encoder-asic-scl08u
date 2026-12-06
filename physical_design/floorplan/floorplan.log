@@ -1,0 +1,20 @@
+[INFO ODB-0227] LEF file: /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef, created 6 layers, 1 vias
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef, created 65 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef, created 22 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef, created 1 library cells
+[WARNING IFP-0028] Core area lower left (500.000, 500.000) snapped to (503.100, 507.000).
+[INFO IFP-0001] Added 39 rows of 255 site CORE.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 2000.000 2000.000 ) um
+[INFO IFP-0101] Core BBox: ( 503.100 507.000 ) ( 1497.600 1495.650 ) um
+[INFO IFP-0102] Core area:                       983212.425 um^2
+[INFO IFP-0103] Total instances area:            457819.980 um^2
+[INFO IFP-0104] Effective utilization:                0.466
+[INFO IFP-0105] Number of instances:                     18
+Custom Row Modification: Removed 19 odd (FS) rows; kept 20 N rows.
+FRAME2X2 IO Ring Placement Summary: 7 Signal Pads, 5 Spare ASPAD00, 2 PVDD01, 2 PVSS01, 7 BTERMs placed.
+DIE_AREA_DBU: 0 0 2000000 2000000
+CORE_AREA_DBU: 503100 507000 1497600 1495650
+ROWS_KEPT: 20
+BTERMS: 7
+INSTS: 27
+Floorplan completed successfully.

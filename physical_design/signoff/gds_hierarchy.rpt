@@ -1,0 +1,38 @@
+================================================================================
+RUN_FINAL_2X2 GDS HIERARCHY & INTEGRITY REPORT
+================================================================================
+GDS File                   : /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/signoff/priority_encoder_FINAL.gds
+Database Unit (um)         : 0.001
+Top Cell                   : priority_encoder
+Top Cell Bounding Box (um) : (0,0;2000,2000)
+Unique Cell Definitions    : 26
+Top-Level Instances        : 403
+Ghost / Missing Cell Refs  : 0 []
+Duplicate Cell Names       : 0 []
+ASPAD00 Sub-Instances      : 0 [] (must be 0 = flat)
+OS0403_SN Instances        : 1 (must be 1)
+Layer 999:0 Polygons       : 2 (PDK max allowed = 2)
+
+--- Master Breakdown ---
+  ASPAD00                  : 5
+  FILLER1                  : 136
+  FILLER2                  : 23
+  FILLER3                  : 20
+  FILLER4                  : 26
+  FILLER5                  : 24
+  FILLER6                  : 23
+  INVR00                   : 2
+  INVR02                   : 3
+  INVR05                   : 3
+  IPAD00                   : 4
+  OR2100                   : 1
+  OR3100                   : 1
+  ORND00                   : 1
+  OS0403_SN                : 1
+  OS_SCL_logo$1            : 1
+  OTPD02                   : 3
+  PVDD01                   : 2
+  PVSS01                   : 2
+  VIA_M2_M1                : 32
+  VIA_M2_M1_10_10_3000_3000 : 8
+  VIA_M2_M1_2_10_3000_3000 : 82

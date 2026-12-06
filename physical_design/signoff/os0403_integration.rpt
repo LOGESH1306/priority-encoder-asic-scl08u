@@ -1,0 +1,27 @@
+================================================================================
+SILICON MARKING (OS0403) VALIDATION & INTEGRATION REPORT
+================================================================================
+Source Marking GDS : /home/echiphub/Downloads/OS0403.gds
+Marking Top Cell   : OS0403_SN
+Marking Local BBox : (0,0;270,60) um (270.000 x 60.000 um)
+Marking Subcells   : ['char_I0 @ (56.300, 29.300)', 'char_I0 @ (105.300, 29.300)', 'char_I4 @ (80.300, 29.300)', 'char_I3 @ (127.500, 29.300)']
+Layer Summary      :
+  L8:0  shapes/merged=13   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L10:0  shapes/merged=13   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L9:0  shapes/merged=13   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L3:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L1:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(3150,3150;263891,55109)
+  L5:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L6:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L2:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L4:0  shapes/merged=19   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L7:0  shapes/merged=13   area=2800.725 um^2 bbox_dbu=(6226,3150;263891,55109)
+  L11:0  shapes/merged=13   area=2800.725 um^2 bbox_dbu=(6226,3150;267150,55109)
+  L28:0  shapes/merged=12   area=16200.000 um^2 bbox_dbu=(0,0;270000,60000)
+  L999:0  shapes/merged=1    area=16200.000 um^2 bbox_dbu=(0,0;270000,60000)
+Target Layout GDS  : /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/signoff/priority_encoder_FINAL.gds
+Placement Origin   : (895.000, 325.000) um, R0, scale=1.0
+Global Placed BBox : (895.000, 325.000) -> (1165.000, 385.000) um
+5um Halo Clearance : PASS (0 um^2 overlap with pads, routing, PDN rings, core, or logo)
+Exact Overlap Area : 0.000000 um^2
+Pre/Post XOR Check : PASS (residual against shifted OS0403_SN = 0.000000 um^2 on all 13 layers)

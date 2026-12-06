@@ -1,0 +1,24 @@
+
+17. Printing statistics.
+
+=== priority_encoder ===
+
+   Number of wires:                 15
+   Number of wire bits:             29
+   Number of public wires:          13
+   Number of public wire bits:      27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     INVR00                          2
+     INVR02                          3
+     INVR05                          3
+     IPAD00                          4
+     OR2100                          1
+     OR3100                          1
+     ORND00                          1
+     OTPD02                          3
+
+   Chip area for module '\priority_encoder': 1216.020000
+

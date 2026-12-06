@@ -1,0 +1,10 @@
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+in[0]                                    10    352   -342 (VIOLATED)
+in[1]                                    10    352   -342 (VIOLATED)
+in[2]                                    10    352   -342 (VIOLATED)
+in[3]                                    10    352   -342 (VIOLATED)
+_5_/OUT1                                  4      4     -0 (VIOLATED)
+

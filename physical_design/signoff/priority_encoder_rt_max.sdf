@@ -1,0 +1,211 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "priority_encoder")
+ (DATE "Fri Dec  4 05:30:53 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "2.4.0")
+ (DIVIDER /)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "priority_encoder")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT in[0] u_pad_in_0/PADIN (0.000::0.000))
+    (INTERCONNECT in[1] u_pad_in_1/PADIN (0.000::0.000))
+    (INTERCONNECT in[2] u_pad_in_2/PADIN (0.000::0.000))
+    (INTERCONNECT in[3] u_pad_in_3/PADIN (0.000::0.000))
+    (INTERCONNECT _2_/OUT1 _4_/IN3 (0.000::0.000))
+    (INTERCONNECT _3_/OUT1 _4_/IN2 (0.000::0.000))
+    (INTERCONNECT _4_/OUT1 u_drv_out0_a/IN1 (0.000::0.000))
+    (INTERCONNECT _5_/OUT1 _6_/IN3 (0.000::0.000))
+    (INTERCONNECT _5_/OUT1 u_drv_out1_a/IN1 (0.000::0.000))
+    (INTERCONNECT _6_/OUT1 u_drv_val_a/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_out0_a/OUT1 u_drv_out0_b/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_out0_b/OUT1 u_pad_out_0/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_out1_a/OUT1 u_drv_out1_b/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_out1_b/OUT1 u_pad_out_1/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_val_a/OUT1 u_drv_val_b/IN1 (0.000::0.000))
+    (INTERCONNECT u_drv_val_b/OUT1 u_pad_valid/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_in_0/OUT1 _6_/IN2 (0.000::0.000))
+    (INTERCONNECT u_pad_in_1/OUT1 _3_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_in_1/OUT1 _6_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_in_2/OUT1 _4_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_in_2/OUT1 _5_/IN2 (0.000::0.000))
+    (INTERCONNECT u_pad_in_3/OUT1 _2_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_in_3/OUT1 _5_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_out_0/PAD out[0] (0.000::0.000))
+    (INTERCONNECT u_pad_out_1/PAD out[1] (0.000::0.000))
+    (INTERCONNECT u_pad_valid/PAD valid (0.000::0.000))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE _2_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.777::0.777) (0.571::0.571))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE _3_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.771::0.771) (0.566::0.566))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "ORND00")
+  (INSTANCE _4_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (1.414::1.414) (0.858::0.858))
+    (IOPATH IN2 OUT1 (1.299::1.299) (0.791::0.791))
+    (IOPATH IN3 OUT1 (0.822::0.822) (0.753::0.753))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OR2100")
+  (INSTANCE _5_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (1.975::1.975) (2.355::2.355))
+    (IOPATH IN2 OUT1 (2.093::2.093) (2.450::2.450))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OR3100")
+  (INSTANCE _6_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (1.775::1.775) (1.881::1.881))
+    (IOPATH IN2 OUT1 (1.635::1.635) (1.799::1.799))
+    (IOPATH IN3 OUT1 (1.626::1.627) (1.755::1.755))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR02")
+  (INSTANCE u_drv_out0_a)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.642::0.684) (0.560::0.630))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_drv_out0_b)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.765::0.812) (0.652::0.658))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR02")
+  (INSTANCE u_drv_out1_a)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.796::0.797) (0.634::0.635))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_drv_out1_b)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.816::0.816) (0.676::0.676))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR02")
+  (INSTANCE u_drv_val_a)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.636::0.636) (0.556::0.562))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_drv_val_b)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.763::0.766) (0.651::0.652))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "IPAD00")
+  (INSTANCE u_pad_in_0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (1.918::1.918) (2.068::2.068))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "IPAD00")
+  (INSTANCE u_pad_in_1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (1.948::1.948) (2.100::2.100))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "IPAD00")
+  (INSTANCE u_pad_in_2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (1.927::1.927) (2.078::2.078))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "IPAD00")
+  (INSTANCE u_pad_in_3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (1.921::1.921) (2.071::2.071))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_out_0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (2.279::2.279) (2.199::2.200))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_out_1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (2.280::2.280) (2.201::2.201))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_valid)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (2.279::2.279) (2.199::2.199))
+   )
+  )
+ )
+)

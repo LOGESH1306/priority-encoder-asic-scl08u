@@ -1,0 +1,12 @@
+================================================================================
+PADFRAME INTEGRATION & ALIGNMENT REPORT
+================================================================================
+Chip GDS         : /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/signoff/priority_encoder_FINAL.gds
+Official Frame   : /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/frame2mmx2mm.gds
+Chip BBox (um)   : (0,0;2000,2000)
+Frame BBox (um)  : (0,0;2000,2000)
+Chip L11:0 Pads  : 18 (excluding OS0403_SN marking)
+Frame L11:0 Pads : 18
+L11:0 XOR Area   : 0.000000 um^2 (count=0)
+OS_SCL_logo$1    : PRESENT
+Alignment Status : PASS

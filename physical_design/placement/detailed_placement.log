@@ -1,0 +1,240 @@
+[INFO ORD-0030] Using 4 thread(s).
+[INFO ODB-0227] LEF file: /labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef, created 6 layers, 1 vias
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/core_cp8d_fixed.lef, created 65 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/pads_cp8d_fixed.lef, created 22 library cells
+[INFO ODB-0227] LEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/corner_cp8d_fixed.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/placement/priority_encoder_gpl.def
+[INFO ODB-0128] Design: priority_encoder
+[INFO ODB-0130]     Created 9 pins.
+[INFO ODB-0131]     Created 27 components and 100 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 54 connections.
+[INFO ODB-0133]     Created 22 nets and 41 connections.
+[INFO ODB-0134] Finished DEF file: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/placement/priority_encoder_gpl.def
+[WARNING ORD-2056] The following 162 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  ADNR00
+  ADR100
+  AND200
+  AND201
+  AND300
+  AND400
+  AND500
+  AOI400
+  BUFF00
+  CDRI00
+  CDRI01
+  DC2400
+  DELY00
+  DFCL11
+  DFFL11
+  DFPC11
+  DFPR11
+  INVR00
+  INVR01
+  INVR02
+  INVR03
+  INVR04
+  INVR05
+  LTCH11
+  LTCL11
+  LTPC11
+  LTPR11
+  MX2100
+  MX4100
+  NND200
+  NND201
+  NND300
+  NND400
+  NND500
+  NND600
+  NND700
+  NOR200
+  NOR201
+  NOR300
+  NOR400
+  NOR500
+  NOR600
+  NOR700
+  OAI400
+  OR2100
+  OR2101
+  OR3100
+  OR4100
+  ORND00
+  TBUF00
+  TBUF01
+  TINV00
+  TINV01
+  TRAN00
+  VDDCON
+  VSSCON
+  XNR200
+  XOR200
+  XOR300
+  ASPAD00
+  BPT101
+  BPT102
+  BPT103
+  BPT201
+  BPT202
+  BPT301
+  BPT302
+  IPAD00
+  IPPD00
+  IPPU00
+  IPSH00
+  OTPD01
+  OTPD02
+  OTPD03
+  OTPD04
+  OTTR01
+  OTTR02
+  OTTR03
+  PVDD01
+  PVSS01
+  SPAD00
+  ADNR00
+  ADR100
+  AND200
+  AND201
+  AND300
+  AND400
+  AND500
+  AOI400
+  BUFF00
+  CDRI00
+  CDRI01
+  DC2400
+  DELY00
+  DFCL11
+  DFFL11
+  DFPC11
+  DFPR11
+  INVR00
+  INVR01
+  INVR02
+  INVR03
+  INVR04
+  INVR05
+  LTCH11
+  LTCL11
+  LTPC11
+  LTPR11
+  MX2100
+  MX4100
+  NND200
+  NND201
+  NND300
+  NND400
+  NND500
+  NND600
+  NND700
+  NOR200
+  NOR201
+  NOR300
+  NOR400
+  NOR500
+  NOR600
+  NOR700
+  OAI400
+  OR2100
+  OR2101
+  OR3100
+  OR4100
+  ORND00
+  TBUF00
+  TBUF01
+  TINV00
+  TINV01
+  TRAN00
+  VDDCON
+  VSSCON
+  XNR200
+  XOR200
+  XOR300
+  ASPAD00
+  BPT101
+  BPT102
+  BPT103
+  BPT201
+  BPT202
+  BPT301
+  BPT302
+  IPAD00
+  IPPD00
+  IPPU00
+  IPSH00
+  OTPD01
+  OTPD02
+  OTPD03
+  OTPD04
+  OTTR01
+  OTTR02
+  OTTR03
+  PVDD01
+  PVSS01
+  SPAD00
+[INFO DPL-0006] Core area: 983212.43 um^2
+[INFO DPL-0007] Movable instances area: 4448.93 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 0.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 11 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          2 |         2 |         0
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.01s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   9
+total displacement        241.6 u
+average displacement       22.0 u
+max displacement           47.8 u
+original HPWL            7419.1 u
+legalized HPWL           7450.9 u
+delta HPWL                    0 %
+
+=== Pre-Repair Placement Timing ===
+worst slack max 4.01
+worst slack min 2.87
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.04s
+[INFO DPL-0006] Core area: 983212.43 um^2
+[INFO DPL-0007] Movable instances area: 4448.93 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 0.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 11 cells
+[INFO DPL-0500] Runtime: 0.00s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL            7450.9 u
+legalized HPWL           7450.9 u
+delta HPWL                    0 %
+
+Design area 4449 um^2 0% utilization.
+=== Post-Repair Placement Timing ===
+worst slack max 4.01
+worst slack min 2.87
+Detailed placement & legalization completed successfully.
