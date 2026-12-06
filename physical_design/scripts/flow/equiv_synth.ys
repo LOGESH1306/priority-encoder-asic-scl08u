@@ -1,0 +1,23 @@
+# Formal equivalence check: RTL vs synthesized netlist (combinational priority_encoder)
+read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v
+read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v
+read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v
+prep -top priority_encoder
+flatten
+opt -purge
+design -stash gold
+
+read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v
+read_verilog /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/synthesis/priority_encoder_sys.v
+prep -top priority_encoder
+flatten
+opt -purge
+design -stash gate
+
+design -copy-from gold -as gold priority_encoder
+design -copy-from gate -as gate priority_encoder
+equiv_make gold gate equiv
+prep -top equiv
+equiv_simple -undef
+equiv_induct
+equiv_status -assert
