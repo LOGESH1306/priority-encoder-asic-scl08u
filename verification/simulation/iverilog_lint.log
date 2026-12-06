@@ -1,0 +1,88 @@
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:122: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:123: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:124: warning: implicit definition of wire 'scl_net_and_-02b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:125: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:126: warning: implicit definition of wire 'scl_net_and_1b2b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:131: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:131: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:132: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:132: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:133: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:133: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:134: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:134: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:135: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:135: warning: choosing typ expression.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:151: warning: implicit definition of wire 'select_logic_net_0_O1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:152: warning: implicit definition of wire 'select_logic_net_1_O1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:300: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:301: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:302: warning: implicit definition of wire 'scl_net_and_-02b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:303: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:304: warning: implicit definition of wire 'scl_net_and_-03b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:305: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:306: warning: implicit definition of wire 'scl_net_and_1b2b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:307: warning: implicit definition of wire 'scl_net_and_1b3b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:414: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:416: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:418: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:464: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:497: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:524: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:526: warning: implicit definition of wire 'scl_cnd_tchks0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:562: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:709: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:738: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:773: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:775: warning: implicit definition of wire 'scl_cnd_tchks0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:814: warning: implicit definition of wire 'Q_buf'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:846: warning: implicit definition of wire 'Q_I'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:871: warning: implicit definition of wire 'scl_net_not_5'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:872: warning: implicit definition of wire 'select_logic_net_0_O0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:873: warning: implicit definition of wire 'scl_net_not_4'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:874: warning: implicit definition of wire 'select_logic_net_1_O0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:875: warning: implicit definition of wire 'select_logic_net_2_O0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:876: warning: implicit definition of wire 'select_logic_net_3_O0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1030: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1031: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1032: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1033: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1034: warning: implicit definition of wire 'scl_net_not_4'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1035: warning: implicit definition of wire 'scl_net_not_5'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1066: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1067: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1068: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1069: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1070: warning: implicit definition of wire 'scl_net_not_4'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1071: warning: implicit definition of wire 'scl_net_not_5'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1072: warning: implicit definition of wire 'scl_net_not_6'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1227: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1228: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1229: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1230: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1231: warning: implicit definition of wire 'scl_net_not_4'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1232: warning: implicit definition of wire 'scl_net_not_5'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1263: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1264: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1265: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1266: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1267: warning: implicit definition of wire 'scl_net_not_4'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1268: warning: implicit definition of wire 'scl_net_not_5'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1269: warning: implicit definition of wire 'scl_net_not_6'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1302: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1303: warning: implicit definition of wire 'scl_net_not_3'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1304: warning: implicit definition of wire 'scl_net_and_2b3b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1305: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1306: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1307: warning: implicit definition of wire 'scl_net_and_-01b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1427: warning: implicit definition of wire 'scl_net_not_0'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1428: warning: implicit definition of wire 'scl_net_not_1'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1429: warning: implicit definition of wire 'scl_net_and_-01b'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1430: warning: implicit definition of wire 'scl_net_not_2'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1664: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1688: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1712: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1738: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1772: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1806: warning: implicit definition of wire 'a'.
+/labroot/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/verilog/cp8d.v:1840: warning: implicit definition of wire 'a'.

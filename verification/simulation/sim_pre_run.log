@@ -1,0 +1,30 @@
+VCD info: dumpfile /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/verification/tb_prelayout.vcd opened for output.
+=== 1. Exhaustive 16-Combination Truth Table Verification ===
+PASS: in=0000 -> out=00 valid=0 (t=70000)
+PASS: in=0001 -> out=00 valid=1 (t=120000)
+PASS: in=0010 -> out=01 valid=1 (t=170000)
+PASS: in=0011 -> out=01 valid=1 (t=220000)
+PASS: in=0100 -> out=10 valid=1 (t=270000)
+PASS: in=0101 -> out=10 valid=1 (t=320000)
+PASS: in=0110 -> out=10 valid=1 (t=370000)
+PASS: in=0111 -> out=10 valid=1 (t=420000)
+PASS: in=1000 -> out=11 valid=1 (t=470000)
+PASS: in=1001 -> out=11 valid=1 (t=520000)
+PASS: in=1010 -> out=11 valid=1 (t=570000)
+PASS: in=1011 -> out=11 valid=1 (t=620000)
+PASS: in=1100 -> out=11 valid=1 (t=670000)
+PASS: in=1101 -> out=11 valid=1 (t=720000)
+PASS: in=1110 -> out=11 valid=1 (t=770000)
+PASS: in=1111 -> out=11 valid=1 (t=820000)
+=== 2. Reverse & Simultaneous Multi-Bit Priority Stress ===
+PASS: in=1111 -> out=11 valid=1 (t=870000)
+PASS: in=0111 -> out=10 valid=1 (t=920000)
+PASS: in=0011 -> out=01 valid=1 (t=970000)
+PASS: in=0001 -> out=00 valid=1 (t=1020000)
+PASS: in=0000 -> out=00 valid=0 (t=1070000)
+PASS: in=1010 -> out=11 valid=1 (t=1120000)
+PASS: in=0101 -> out=10 valid=1 (t=1170000)
+PASS: in=1001 -> out=11 valid=1 (t=1220000)
+============================================================
+SUMMARY: total_checks=24, errors=0
+STATUS: ALL FUNCTIONAL CHECKS PASSED

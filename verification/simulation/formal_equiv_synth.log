@@ -1,0 +1,1273 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2019  Clifford Wolf <clifford@clifford.at>           |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+
+
+-- Executing script file `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/scripts/equiv_synth.ys' --
+
+1. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v' to AST representation.
+Generating RTLIL representation for module `\INVR00'.
+Generating RTLIL representation for module `\INVR02'.
+Generating RTLIL representation for module `\INVR03'.
+Generating RTLIL representation for module `\INVR04'.
+Generating RTLIL representation for module `\INVR05'.
+Generating RTLIL representation for module `\BUFF00'.
+Generating RTLIL representation for module `\NND200'.
+Generating RTLIL representation for module `\NND300'.
+Generating RTLIL representation for module `\NND400'.
+Generating RTLIL representation for module `\NOR200'.
+Generating RTLIL representation for module `\NOR300'.
+Generating RTLIL representation for module `\NOR400'.
+Generating RTLIL representation for module `\NOR500'.
+Generating RTLIL representation for module `\DC2400'.
+Generating RTLIL representation for module `\AND200'.
+Generating RTLIL representation for module `\AND300'.
+Generating RTLIL representation for module `\AND400'.
+Generating RTLIL representation for module `\OR2100'.
+Generating RTLIL representation for module `\OR3100'.
+Generating RTLIL representation for module `\XOR200'.
+Generating RTLIL representation for module `\XNR200'.
+Generating RTLIL representation for module `\ADNR00'.
+Generating RTLIL representation for module `\ORND00'.
+Generating RTLIL representation for module `\AOI400'.
+Generating RTLIL representation for module `\OAI400'.
+Generating RTLIL representation for module `\MX2100'.
+Generating RTLIL representation for module `\MX4100'.
+Generating RTLIL representation for module `\DFCL11'.
+Generating RTLIL representation for module `\IPAD00'.
+Generating RTLIL representation for module `\IPSH00'.
+Generating RTLIL representation for module `\OTPD02'.
+Generating RTLIL representation for module `\VDDCON'.
+Generating RTLIL representation for module `\VSSCON'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v' to AST representation.
+Generating RTLIL representation for module `\priority_encoder_core'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_io.v' to AST representation.
+Generating RTLIL representation for module `\priority_encoder'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \priority_encoder_core
+Used module:     \OTPD02
+Used module:     \INVR05
+Used module:     \INVR02
+Used module:     \IPAD00
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \priority_encoder_core
+Used module:     \OTPD02
+Used module:     \INVR05
+Used module:     \INVR02
+Used module:     \IPAD00
+Removing unused module `\VSSCON'.
+Removing unused module `\VDDCON'.
+Removing unused module `\IPSH00'.
+Removing unused module `\DFCL11'.
+Removing unused module `\MX4100'.
+Removing unused module `\MX2100'.
+Removing unused module `\OAI400'.
+Removing unused module `\AOI400'.
+Removing unused module `\ORND00'.
+Removing unused module `\ADNR00'.
+Removing unused module `\XNR200'.
+Removing unused module `\XOR200'.
+Removing unused module `\OR3100'.
+Removing unused module `\OR2100'.
+Removing unused module `\AND400'.
+Removing unused module `\AND300'.
+Removing unused module `\AND200'.
+Removing unused module `\DC2400'.
+Removing unused module `\NOR500'.
+Removing unused module `\NOR400'.
+Removing unused module `\NOR300'.
+Removing unused module `\NOR200'.
+Removing unused module `\NND400'.
+Removing unused module `\NND300'.
+Removing unused module `\NND200'.
+Removing unused module `\BUFF00'.
+Removing unused module `\INVR04'.
+Removing unused module `\INVR03'.
+Removing unused module `\INVR00'.
+Removed 29 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82 in module priority_encoder_core.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_INIT pass (extract init attributes).
+
+4.2.4. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82'.
+     1/10: $4\valid[0:0]
+     2/10: $4\out[1:0]
+     3/10: $3\valid[0:0]
+     4/10: $3\out[1:0]
+     5/10: $2\valid[0:0]
+     6/10: $2\out[1:0]
+     7/10: $1\valid[0:0]
+     8/10: $1\out[1:0]
+     9/10: $0\valid[0:0]
+    10/10: $0\out[1:0]
+
+4.2.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\priority_encoder_core.\out' from process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82'.
+No latch inferred for signal `\priority_encoder_core.\valid' from process `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82'.
+
+4.2.7. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `\priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82'.
+Removing empty process `priority_encoder_core.$proc$/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/src/priority_encoder_core.v:12$82'.
+Cleaned up 4 empty switches.
+
+4.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module priority_encoder_core.
+Optimizing module INVR02.
+Optimizing module OTPD02.
+
+4.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \priority_encoder_core..
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \OTPD02..
+Removed 0 unused cells and 33 unused wires.
+<suppressed ~3 debug messages>
+
+4.5. Executing CHECK pass (checking for obvious problems).
+checking module INVR02..
+checking module INVR05..
+checking module IPAD00..
+checking module OTPD02..
+checking module priority_encoder..
+checking module priority_encoder_core..
+found and reported 0 problems.
+
+4.6. Executing OPT pass (performing simple optimizations).
+
+4.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+Optimizing module priority_encoder_core.
+
+4.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Finding identical cells in module `\priority_encoder_core'.
+Removed a total of 0 cells.
+
+4.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \INVR02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \INVR05..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \IPAD00..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \OTPD02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority_encoder_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$101.
+    dead port 1/2 on $mux $procmux$104.
+    dead port 1/2 on $mux $procmux$110.
+    dead port 1/2 on $mux $procmux$113.
+    dead port 1/2 on $mux $procmux$119.
+    dead port 1/2 on $mux $procmux$122.
+    dead port 1/2 on $mux $procmux$128.
+    dead port 1/2 on $mux $procmux$134.
+    dead port 1/2 on $mux $procmux$87.
+    dead port 1/2 on $mux $procmux$90.
+    dead port 1/2 on $mux $procmux$93.
+    dead port 1/2 on $mux $procmux$98.
+Removed 12 multiplexer ports.
+<suppressed ~2 debug messages>
+
+4.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \INVR02.
+  Optimizing cells in module \INVR05.
+  Optimizing cells in module \IPAD00.
+  Optimizing cells in module \OTPD02.
+  Optimizing cells in module \priority_encoder.
+  Optimizing cells in module \priority_encoder_core.
+Performed a total of 0 changes.
+
+4.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Finding identical cells in module `\priority_encoder_core'.
+Removed a total of 0 cells.
+
+4.6.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+4.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \priority_encoder_core..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+4.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+Optimizing module priority_encoder_core.
+
+4.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \INVR02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \INVR05..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \IPAD00..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \OTPD02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority_encoder_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+4.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \INVR02.
+  Optimizing cells in module \INVR05.
+  Optimizing cells in module \IPAD00.
+  Optimizing cells in module \OTPD02.
+  Optimizing cells in module \priority_encoder.
+  Optimizing cells in module \priority_encoder_core.
+Performed a total of 0 changes.
+
+4.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Finding identical cells in module `\priority_encoder_core'.
+Removed a total of 0 cells.
+
+4.6.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+4.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \priority_encoder_core..
+
+4.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+Optimizing module priority_encoder_core.
+
+4.6.16. Finished OPT passes. (There is nothing left to do.)
+
+4.7. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from mux cell priority_encoder_core.$procmux$116 ($mux).
+Removed top 1 bits (of 2) from wire priority_encoder_core.$3\out[1:0].
+
+4.8. Executing MEMORY_DFF pass (merging $dff cells to $memrd and $memwr).
+
+4.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \priority_encoder_core..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+4.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.11. Executing OPT pass (performing simple optimizations).
+
+4.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+Optimizing module priority_encoder_core.
+
+4.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Finding identical cells in module `\priority_encoder_core'.
+Removed a total of 0 cells.
+
+4.11.3. Executing OPT_RMDFF pass (remove dff with constant values).
+
+4.11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \priority_encoder_core..
+
+4.11.5. Finished fast OPT passes.
+
+4.12. Printing statistics.
+
+=== INVR02 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $not                            1
+
+=== INVR05 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $not                            1
+
+=== IPAD00 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== OTPD02 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== priority_encoder ===
+
+   Number of wires:                 10
+   Number of wire bits:             20
+   Number of public wires:          10
+   Number of public wire bits:      20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     INVR02                          3
+     INVR05                          3
+     IPAD00                          4
+     OTPD02                          3
+     priority_encoder_core           1
+
+=== priority_encoder_core ===
+
+   Number of wires:                  8
+   Number of wire bits:             13
+   Number of public wires:           3
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $mux                            7
+
+=== design hierarchy ===
+
+   priority_encoder                  1
+     INVR02                          3
+     INVR05                          3
+     IPAD00                          4
+     OTPD02                          3
+     priority_encoder_core           1
+
+   Number of wires:                 44
+   Number of wire bits:             59
+   Number of public wires:          39
+   Number of public wire bits:      53
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 13
+     $mux                            7
+     $not                            6
+
+4.13. Executing CHECK pass (checking for obvious problems).
+checking module INVR02..
+checking module INVR05..
+checking module IPAD00..
+checking module OTPD02..
+checking module priority_encoder..
+checking module priority_encoder_core..
+found and reported 0 problems.
+
+5. Executing FLATTEN pass (flatten design).
+Using template IPAD00 for cells of type IPAD00.
+Using template priority_encoder_core for cells of type priority_encoder_core.
+Using template INVR02 for cells of type INVR02.
+Using template INVR05 for cells of type INVR05.
+Using template OTPD02 for cells of type OTPD02.
+<suppressed ~14 debug messages>
+No more expansions possible.
+Deleting now unused module INVR02.
+Deleting now unused module INVR05.
+Deleting now unused module IPAD00.
+Deleting now unused module OTPD02.
+Deleting now unused module priority_encoder_core.
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+<suppressed ~3 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+Removed 3 unused cells and 36 unused wires.
+<suppressed ~39 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+6.16. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/config/cp8d_yosys_cells.v' to AST representation.
+Generating RTLIL representation for module `\INVR00'.
+Generating RTLIL representation for module `\INVR02'.
+Generating RTLIL representation for module `\INVR03'.
+Generating RTLIL representation for module `\INVR04'.
+Generating RTLIL representation for module `\INVR05'.
+Generating RTLIL representation for module `\BUFF00'.
+Generating RTLIL representation for module `\NND200'.
+Generating RTLIL representation for module `\NND300'.
+Generating RTLIL representation for module `\NND400'.
+Generating RTLIL representation for module `\NOR200'.
+Generating RTLIL representation for module `\NOR300'.
+Generating RTLIL representation for module `\NOR400'.
+Generating RTLIL representation for module `\NOR500'.
+Generating RTLIL representation for module `\DC2400'.
+Generating RTLIL representation for module `\AND200'.
+Generating RTLIL representation for module `\AND300'.
+Generating RTLIL representation for module `\AND400'.
+Generating RTLIL representation for module `\OR2100'.
+Generating RTLIL representation for module `\OR3100'.
+Generating RTLIL representation for module `\XOR200'.
+Generating RTLIL representation for module `\XNR200'.
+Generating RTLIL representation for module `\ADNR00'.
+Generating RTLIL representation for module `\ORND00'.
+Generating RTLIL representation for module `\AOI400'.
+Generating RTLIL representation for module `\OAI400'.
+Generating RTLIL representation for module `\MX2100'.
+Generating RTLIL representation for module `\MX4100'.
+Generating RTLIL representation for module `\DFCL11'.
+Generating RTLIL representation for module `\IPAD00'.
+Generating RTLIL representation for module `\IPSH00'.
+Generating RTLIL representation for module `\OTPD02'.
+Generating RTLIL representation for module `\VDDCON'.
+Generating RTLIL representation for module `\VSSCON'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/synthesis/priority_encoder_sys.v
+Parsing Verilog input from `/labroot/OpenLane/designs/project_scl_cp8d/priority_encoder/RUN_FINAL_2X2/results/synthesis/priority_encoder_sys.v' to AST representation.
+Generating RTLIL representation for module `\priority_encoder'.
+Successfully finished Verilog frontend.
+
+9. Executing PREP pass.
+
+9.1. Executing HIERARCHY pass (managing design hierarchy).
+
+9.1.1. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \OTPD02
+Used module:     \IPAD00
+Used module:     \INVR05
+Used module:     \INVR02
+Used module:     \OR3100
+Used module:     \OR2100
+Used module:     \ORND00
+Used module:     \INVR00
+
+9.1.2. Analyzing design hierarchy..
+Top module:  \priority_encoder
+Used module:     \OTPD02
+Used module:     \IPAD00
+Used module:     \INVR05
+Used module:     \INVR02
+Used module:     \OR3100
+Used module:     \OR2100
+Used module:     \ORND00
+Used module:     \INVR00
+Removing unused module `\VSSCON'.
+Removing unused module `\VDDCON'.
+Removing unused module `\IPSH00'.
+Removing unused module `\DFCL11'.
+Removing unused module `\MX4100'.
+Removing unused module `\MX2100'.
+Removing unused module `\OAI400'.
+Removing unused module `\AOI400'.
+Removing unused module `\ADNR00'.
+Removing unused module `\XNR200'.
+Removing unused module `\XOR200'.
+Removing unused module `\AND400'.
+Removing unused module `\AND300'.
+Removing unused module `\AND200'.
+Removing unused module `\DC2400'.
+Removing unused module `\NOR500'.
+Removing unused module `\NOR400'.
+Removing unused module `\NOR300'.
+Removing unused module `\NOR200'.
+Removing unused module `\NND400'.
+Removing unused module `\NND300'.
+Removing unused module `\NND200'.
+Removing unused module `\BUFF00'.
+Removing unused module `\INVR04'.
+Removing unused module `\INVR03'.
+Removed 25 unused modules.
+
+9.2. Executing PROC pass (convert processes to netlists).
+
+9.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+9.2.3. Executing PROC_INIT pass (extract init attributes).
+
+9.2.4. Executing PROC_ARST pass (detect async resets in processes).
+
+9.2.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+9.2.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+9.2.7. Executing PROC_DFF pass (convert process syncs to FFs).
+
+9.2.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+Optimizing module OR3100.
+Optimizing module OR2100.
+Optimizing module INVR05.
+Optimizing module ORND00.
+Optimizing module IPAD00.
+Optimizing module INVR02.
+Optimizing module INVR00.
+
+9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+Finding unused cells or wires in module \OR3100..
+Finding unused cells or wires in module \OR2100..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \ORND00..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR00..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~6 debug messages>
+
+9.5. Executing CHECK pass (checking for obvious problems).
+checking module INVR00..
+checking module INVR02..
+checking module INVR05..
+checking module IPAD00..
+checking module OR2100..
+checking module OR3100..
+checking module ORND00..
+checking module OTPD02..
+checking module priority_encoder..
+found and reported 0 problems.
+
+9.6. Executing OPT pass (performing simple optimizations).
+
+9.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR00.
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OR2100.
+Optimizing module OR3100.
+Optimizing module ORND00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+
+9.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR00'.
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OR2100'.
+Finding identical cells in module `\OR3100'.
+Finding identical cells in module `\ORND00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+9.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \INVR00..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \INVR02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \INVR05..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \IPAD00..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \OR2100..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \OR3100..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \ORND00..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \OTPD02..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \INVR00.
+  Optimizing cells in module \INVR02.
+  Optimizing cells in module \INVR05.
+  Optimizing cells in module \IPAD00.
+  Optimizing cells in module \OR2100.
+  Optimizing cells in module \OR3100.
+  Optimizing cells in module \ORND00.
+  Optimizing cells in module \OTPD02.
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+9.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR00'.
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OR2100'.
+Finding identical cells in module `\OR3100'.
+Finding identical cells in module `\ORND00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+9.6.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+9.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR00..
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OR2100..
+Finding unused cells or wires in module \OR3100..
+Finding unused cells or wires in module \ORND00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+
+9.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR00.
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OR2100.
+Optimizing module OR3100.
+Optimizing module ORND00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+
+9.6.9. Finished OPT passes. (There is nothing left to do.)
+
+9.7. Executing WREDUCE pass (reducing word size of cells).
+
+9.8. Executing MEMORY_DFF pass (merging $dff cells to $memrd and $memwr).
+
+9.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR00..
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OR2100..
+Finding unused cells or wires in module \OR3100..
+Finding unused cells or wires in module \ORND00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+
+9.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+9.11. Executing OPT pass (performing simple optimizations).
+
+9.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module INVR00.
+Optimizing module INVR02.
+Optimizing module INVR05.
+Optimizing module IPAD00.
+Optimizing module OR2100.
+Optimizing module OR3100.
+Optimizing module ORND00.
+Optimizing module OTPD02.
+Optimizing module priority_encoder.
+
+9.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\INVR00'.
+Finding identical cells in module `\INVR02'.
+Finding identical cells in module `\INVR05'.
+Finding identical cells in module `\IPAD00'.
+Finding identical cells in module `\OR2100'.
+Finding identical cells in module `\OR3100'.
+Finding identical cells in module `\ORND00'.
+Finding identical cells in module `\OTPD02'.
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+9.11.3. Executing OPT_RMDFF pass (remove dff with constant values).
+
+9.11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \INVR00..
+Finding unused cells or wires in module \INVR02..
+Finding unused cells or wires in module \INVR05..
+Finding unused cells or wires in module \IPAD00..
+Finding unused cells or wires in module \OR2100..
+Finding unused cells or wires in module \OR3100..
+Finding unused cells or wires in module \ORND00..
+Finding unused cells or wires in module \OTPD02..
+Finding unused cells or wires in module \priority_encoder..
+
+9.11.5. Finished fast OPT passes.
+
+9.12. Printing statistics.
+
+=== INVR00 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $not                            1
+
+=== INVR02 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $not                            1
+
+=== INVR05 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $not                            1
+
+=== IPAD00 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== OR2100 ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $or                             1
+
+=== OR3100 ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $or                             2
+
+=== ORND00 ===
+
+   Number of wires:                  6
+   Number of wire bits:              6
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $and                            1
+     $not                            1
+     $or                             1
+
+=== OTPD02 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== priority_encoder ===
+
+   Number of wires:                 15
+   Number of wire bits:             29
+   Number of public wires:          15
+   Number of public wire bits:      29
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     INVR00                          2
+     INVR02                          3
+     INVR05                          3
+     IPAD00                          4
+     OR2100                          1
+     OR3100                          1
+     ORND00                          1
+     OTPD02                          3
+
+=== design hierarchy ===
+
+   priority_encoder                  1
+     INVR00                          2
+     INVR02                          3
+     INVR05                          3
+     IPAD00                          4
+     OR2100                          1
+     OR3100                          1
+     ORND00                          1
+     OTPD02                          3
+
+   Number of wires:                 59
+   Number of wire bits:             73
+   Number of public wires:          56
+   Number of public wire bits:      70
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $and                            1
+     $not                            9
+     $or                             4
+
+9.13. Executing CHECK pass (checking for obvious problems).
+checking module INVR00..
+checking module INVR02..
+checking module INVR05..
+checking module IPAD00..
+checking module OR2100..
+checking module OR3100..
+checking module ORND00..
+checking module OTPD02..
+checking module priority_encoder..
+found and reported 0 problems.
+
+10. Executing FLATTEN pass (flatten design).
+Using template IPAD00 for cells of type IPAD00.
+Using template INVR00 for cells of type INVR00.
+Using template OR2100 for cells of type OR2100.
+Using template INVR02 for cells of type INVR02.
+Using template ORND00 for cells of type ORND00.
+Using template INVR05 for cells of type INVR05.
+Using template OR3100 for cells of type OR3100.
+Using template OTPD02 for cells of type OTPD02.
+<suppressed ~18 debug messages>
+No more expansions possible.
+Deleting now unused module INVR00.
+Deleting now unused module INVR02.
+Deleting now unused module INVR05.
+Deleting now unused module IPAD00.
+Deleting now unused module OR2100.
+Deleting now unused module OR3100.
+Deleting now unused module ORND00.
+Deleting now unused module OTPD02.
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+<suppressed ~3 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+Removed 2 unused cells and 49 unused wires.
+<suppressed ~51 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \priority_encoder..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \priority_encoder.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\priority_encoder'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \priority_encoder..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module priority_encoder.
+
+11.16. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: in_gold (\in_gold), in_gate (\in_gate) -> in
+Presumably equivalent wires: out_gold (\out_gold), out_gate ({ \_5_.OUT1_gate \_4_.OUT1_gate }) -> out
+Presumably equivalent wires: valid_gold (\valid_gold), valid_gate (\valid_gate) -> valid
+
+13. Executing PREP pass.
+
+13.1. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+13.1.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+13.2. Executing PROC pass (convert processes to netlists).
+
+13.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+13.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+13.2.3. Executing PROC_INIT pass (extract init attributes).
+
+13.2.4. Executing PROC_ARST pass (detect async resets in processes).
+
+13.2.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+13.2.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+13.2.7. Executing PROC_DFF pass (convert process syncs to FFs).
+
+13.2.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+13.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+13.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+13.5. Executing CHECK pass (checking for obvious problems).
+checking module equiv..
+found and reported 0 problems.
+
+13.6. Executing OPT pass (performing simple optimizations).
+
+13.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+13.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+13.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+13.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \equiv.
+Performed a total of 0 changes.
+
+13.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+13.6.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+13.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+13.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+13.6.9. Finished OPT passes. (There is nothing left to do.)
+
+13.7. Executing WREDUCE pass (reducing word size of cells).
+
+13.8. Executing MEMORY_DFF pass (merging $dff cells to $memrd and $memwr).
+
+13.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+13.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+13.11. Executing OPT pass (performing simple optimizations).
+
+13.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+13.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+13.11.3. Executing OPT_RMDFF pass (remove dff with constant values).
+
+13.11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+13.11.5. Finished fast OPT passes.
+
+13.12. Printing statistics.
+
+=== equiv ===
+
+   Number of wires:                 21
+   Number of wire bits:             34
+   Number of public wires:          14
+   Number of public wire bits:      26
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     $and                            1
+     $equiv                          3
+     $mux                            7
+     $not                            3
+     $or                             4
+
+13.13. Executing CHECK pass (checking for obvious problems).
+checking module equiv..
+found and reported 0 problems.
+
+14. Executing EQUIV_SIMPLE pass.
+Found 3 unproven $equiv cells (2 groups) in equiv:
+ Grouping SAT models for \out:
+  Trying to prove $equiv for \out [0]: success!
+  Trying to prove $equiv for \out [1]: success!
+  Trying to prove $equiv for \valid: success!
+Proved 3 previously unproven $equiv cells.
+
+15. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+16. Executing EQUIV_STATUS pass.
+Found 3 $equiv cells in equiv:
+  Of those cells 3 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: f14810de80
+CPU: user 0.16s system 0.04s, MEM: 21.61 MB total, 10.86 MB resident
+Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+Time spent: 26% 19x opt_expr (0 sec), 18% 16x opt_merge (0 sec), ...
