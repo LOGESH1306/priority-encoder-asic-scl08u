@@ -1,0 +1,29 @@
+# Simulation binaries & waveform dumps
+*.vvp
+*.vcd
+*.fst
+
+# Intermediate OpenROAD / KLayout binary databases & large extracted files
+*.odb
+*.def
+*.spef
+*.lvsdb
+*.cdl
+*.cir
+
+# PDK / Foundry proprietary files (never commit)
+*.lib
+*.lef
+*.lydrc
+*.lylvs
+*.map
+*.rcx.lib
+frame2mmx2mm.gds
+
+# Temporary & OS files
+*.bak
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
